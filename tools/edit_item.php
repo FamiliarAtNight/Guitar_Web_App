@@ -1,5 +1,12 @@
 <?php
 
+    // TODO: allow image file re-upload, I got lazy and don't want to figure it out rn
+
+
+
+
+
+
     include '../dev/db.php';
 
     // pull from post, store in vars
@@ -12,7 +19,7 @@
     $vendor_price = htmlspecialchars($_POST["vendor_price"]);
     $vendor_location = htmlspecialchars($_POST["vendor_location"]);
     $client_charge = htmlspecialchars($_POST["client_charge"]);
-    $picture = htmlspecialchars($_POST["picture"]);
+    
 
     // pretty stuff
     echo "<p><a href = '../pages/inventory_manager.php'>Return to Inventory Manager</a></p>";
@@ -44,9 +51,6 @@
         <br><label>TEMP: </label>
         <input type ='text' value = '$_POST[client_charge]' name ='client_charge' required>
 
-        <br><label>TEMP: </label>
-        <input type ='file' value = '$_POST[picture]' name ='picture' required>
-
         <br><input type ='submit' value ='save edit'>
     </form>";
 
@@ -59,11 +63,10 @@
     $vendor_price = htmlspecialchars($_POST["vendor_price"]);
     $vendor_location = htmlspecialchars($_POST["vendor_location"]);
     $client_charge = htmlspecialchars($_POST["client_charge"]);
-    $picture = htmlspecialchars($_POST["picture"]);
 
     // update db from vars
     // TODO: use prepared statements to stop sql injection from post
-    $sql = "UPDATE Inv_item SET item_type ='$item_type', item_name ='$item_name', retail_price ='$retail_price', retail_location ='$retail_location', vendor_price ='$vendor_price', vendor_location ='$vendor_location', client_charge ='$client_charge', picture ='$picture' WHERE inv_item_id = $inv_item_id";
+    $sql = "UPDATE Inv_item SET item_type ='$item_type', item_name ='$item_name', retail_price ='$retail_price', retail_location ='$retail_location', vendor_price ='$vendor_price', vendor_location ='$vendor_location', client_charge ='$client_charge' WHERE inv_item_id = $inv_item_id";
     $connection->exec($sql);
 
 ?>
