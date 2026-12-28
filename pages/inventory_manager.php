@@ -79,6 +79,7 @@
             echo "<form method ='post' action ='../tools/edit_item.php'>
                 <input type ='hidden' name ='inv_item_id' value ='$inv_item_id'>
                 <input type ='hidden' name ='item_type' value ='$item_type'>
+                <input type ='hidden' name ='item_name' value ='$item_name'>
                 <input type ='hidden' name ='retail_price' value ='$retail_price'>
                 <input type ='hidden' name ='retail_location' value ='$retail_location'>
                 <input type ='hidden' name ='vendor_price' value ='$vendor_price'>
