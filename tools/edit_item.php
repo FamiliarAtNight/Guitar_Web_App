@@ -30,25 +30,25 @@
     echo"<form method ='post'>
         <input type ='hidden' name ='inv_item_id' value ='$inv_item_id'>
 
-        <br><label>TEMP: </label>
+        <br><label>Type: </label>
         <input type ='text' value = '$_POST[item_type]' name ='item_type' required>
         
-        <br><label>TEMP: </label>
+        <br><label>Item Name: </label>
         <input type ='text' value = '$_POST[item_name]' name ='item_name' required>
         
-        <br><label>TEMP: </label>
+        <br><label>Retail Price: </label>
         <input type ='text' value = '$_POST[retail_price]' name ='retail_price' required>
         
-        <br><label>TEMP: </label>
+        <br><label>Retail Location: </label>
         <input type ='text' value = '$_POST[retail_location]' name ='retail_location' required>
         
-        <br><label>TEMP: </label>
+        <br><label>Vendor Price: </label>
         <input type ='text' value = '$_POST[vendor_price]' name ='vendor_price' required>
 
-        <br><label>TEMP: </label>
+        <br><label>Vendor Location: </label>
         <input type ='text' value = '$_POST[vendor_location]' name ='vendor_location' required>
 
-        <br><label>TEMP: </label>
+        <br><label>Client Charge: </label>
         <input type ='text' value = '$_POST[client_charge]' name ='client_charge' required>
 
         <br><input type ='submit' value ='save edit'>
